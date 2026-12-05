@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+data/usage.db
+data/answer_cache.json
+data/settings.json
+.venv/

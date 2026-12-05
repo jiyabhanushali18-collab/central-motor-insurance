@@ -1,0 +1,1513 @@
+{
+  "summary": {
+    "total_live_tests_executed": 39,
+    "original_32": {
+      "passed": 32,
+      "minor_improvement": 0,
+      "failed": 0,
+      "average_score": 9.78
+    },
+    "targeted_7": {
+      "passed": 7,
+      "average_score": 9.84
+    },
+    "post_fix_pytest": "31/31 passed"
+  },
+  "tests": [
+    {
+      "id": "Q01",
+      "topic": "A - Individual Rule (Rule 3)",
+      "question": "What does Rule 3 say about driving a motor vehicle under a learner's licence?",
+      "retrieved_ids": [
+        "R3-1",
+        "R17-1",
+        "R10-1",
+        "R13-1",
+        "R20-1",
+        "R14-1"
+      ],
+      "status": "ok",
+      "sources": [
+        {
+          "id": "R3-1",
+          "label": "Rule 3",
+          "pages": 22
+        }
+      ],
+      "response": "Rule 3 states that the provisions of sub-section (1) of section 3 shall not apply to a person while receiving instructions or gaining experience in driving with the object of presenting themselves for a test of competence to drive, provided the following conditions are met:\n\n* **Learner's Licence:** Such person must be the holder of an effective learner's licence issued in **Form 3** to drive the vehicle (Rule 3(a), PDF page 22).\n* **Instructor Supervision:** They must be accompanied by an instructor holding an effective driving licence to drive that vehicle, and the instructor must be sitting in a position to control or stop the vehicle (Rule 3(b), PDF page 22).\n* **\"L\" Display:** The letter \"L\" in red on a white background must be painted in the front and the rear of the vehicle, or on a plate or card affixed to the front and rear (Rule 3(c), PDF page 22). \n  * *Size requirements:* The painting on the vehicle, plate, or card must not be less than 18 centimeters square. The letter \"L\" itself must not be less than 10 centimeters high, 2 centimeters thick, and 9 centimeters wide at the bottom (Rule 3 Note, PDF page 22).\n* **Motor Cycle Proviso:** A person receiving instructions or gaining experience in driving a motor cycle (with or without a side-car attached) shall not carry any other person on the motor cycle except for the purpose and in the manner referred to in clause (b) (Rule 3 Proviso, PDF page 22).",
+      "pdf_reference": "Rule 3 (p. 22)",
+      "initial_status": "PASS",
+      "initial_score": 9.8,
+      "post_fix_score": 9.8,
+      "post_fix_status": "PASS",
+      "error_found": "None",
+      "correction_needed": "None"
+    },
+    {
+      "id": "Q02",
+      "topic": "A - Individual Rule (Rule 4)",
+      "question": "What documents are accepted as evidence of age and address under Rule 4?",
+      "retrieved_ids": [
+        "R4-1",
+        "R4-2"
+      ],
+      "status": "ok",
+      "sources": [
+        {
+          "id": "R4-1",
+          "label": "Rule 4",
+          "pages": "22-23"
+        },
+        {
+          "id": "R4-2",
+          "label": "Rule 4",
+          "pages": 23
+        }
+      ],
+      "response": "Under Rule 4, every applicant for the issue of a licence shall produce any one or more of the following original documents (or relevant extracts thereof duly attested by a Gazetted Officer of the Central or State Government, an equivalent officer of a local body, a Village Administration Officer, Municipal Corporation Councillor, or Panchayat President) as evidence of address and age:\n\n1. Electoral Roll\n2. Life Insurance Policy\n3. Passport\n4. Pay slip issued by any office of the Central Government, a State Government, or a local body\n5. School certificate\n6. Birth certificate\n7. Certificate granted by a registered medical practitioner not below the rank of a Civil Surgeon, as to the age of the applicant\n8. Any other document or documents as may be prescribed by the State Government under clause (k) of section 28\n9. Proof of legal presence in India in addition to proof of residence in case of foreigners\n\n**Proviso:** If the applicant is unable to produce any of the above-mentioned documents for sufficient reason, the licensing authority may accept an affidavit sworn by the applicant before an Executive Magistrate, a First Class Judicial Magistrate, or a Notary Public as evidence of age and address.",
+      "pdf_reference": "Rule 4 (pp. 22-23)",
+      "initial_status": "PASS",
+      "initial_score": 9.8,
+      "post_fix_score": 9.8,
+      "post_fix_status": "PASS",
+      "error_found": "None",
+      "correction_needed": "None"
+    },
+    {
+      "id": "Q03",
+      "topic": "A - Individual Rule (Rule 5)",
+      "question": "What are the medical certificate requirements under Rule 5?",
+      "retrieved_ids": [
+        "R5-1",
+        "R6-1",
+        "R7-1",
+        "R14-1",
+        "R18-1",
+        "R10-1"
+      ],
+      "status": "ok",
+      "sources": [
+        {
+          "id": "R5-1",
+          "label": "Rule 5",
+          "pages": 23
+        },
+        {
+          "id": "R6-1",
+          "label": "Rule 6",
+          "pages": 24
+        },
+        {
+          "id": "R7-1",
+          "label": "Rule 7",
+          "pages": 24
+        },
+        {
+          "id": "R14-1",
+          "label": "Rule 14",
+          "pages": 29
+        },
+        {
+          "id": "R18-1",
+          "label": "Rule 18",
+          "pages": "32-33"
+        },
+        {
+          "id": "R10-1",
+          "label": "Rule 10",
+          "pages": 27
+        }
+      ],
+      "response": "Yes, here are the medical certificate requirements under Rule 5 (PDF page 23):\n\n* **Non-transport vehicles:** Every application for the issue of a learner's licence, a driving licence, the addition of another class or description of a motor vehicle to a driving licence, or the renewal of a driving licence to drive a vehicle other than a transport vehicle **shall** be accompanied by a self-declaration as to physical fitness in **Form 1** (Rule 5(1)).\n* **Transport vehicles:** Every application for a licence to drive a transport vehicle **shall** be accompanied by a medical certificate in **Form 1-A** issued by a registered medical practitioner referred to in sub-section (3) of section 8 (Rule 5(1)).\n* **Application for medical certificate:** An application for a medical certificate shall contain a declaration in **Form 1** (Rule 5(2)).\n* **Validity and photograph:** A medical certificate issued in **Form 1-A** is valid for a period of one year from the date of its issue and must be accompanied by a passport-size copy of the applicant's photograph (Rule 5(3)).",
+      "pdf_reference": "Rule 5(1)-(3) (p. 23)",
+      "initial_status": "PASS",
+      "initial_score": 9.8,
+      "post_fix_score": 9.8,
+      "post_fix_status": "PASS",
+      "error_found": "None",
+      "correction_needed": "None"
+    },
+    {
+      "id": "Q04",
+      "topic": "A - Individual Rule (Rule 8)",
+      "question": "What is the minimum educational qualification for driving a transport vehicle?",
+      "retrieved_ids": [
+        "R8-1",
+        "R9-3"
+      ],
+      "status": "ok",
+      "sources": [
+        {
+          "id": "R8-1",
+          "label": "Rule 8",
+          "pages": 24
+        }
+      ],
+      "response": "The minimum educational qualification for an applicant to obtain a licence to drive a transport vehicle is a pass in the eighth standard (Rule 8, PDF page 24). \n\nHowever, this minimum educational qualification requirement does not apply to:\n(i) the renewal of a driving licence to drive a transport vehicle; or\n(ii) the addition of another class of transport vehicle to a driving licence that was already held before the commencement of the Motor Vehicles (Amendment) Rules, 2007 (Rule 8, PDF page 24).",
+      "pdf_reference": "Rule 8 (p. 24)",
+      "initial_status": "PASS",
+      "initial_score": 9.8,
+      "post_fix_score": 9.8,
+      "post_fix_status": "PASS",
+      "error_found": "None",
+      "correction_needed": "None"
+    },
+    {
+      "id": "Q05",
+      "topic": "A - Individual Rule (Rule 10)",
+      "question": "Explain the requirements of Rule 10 for a learner's licence.",
+      "retrieved_ids": [
+        "R10-1",
+        "R5-1",
+        "R6-1",
+        "R13-1",
+        "R17-1",
+        "R14-1"
+      ],
+      "status": "ok",
+      "sources": [
+        {
+          "id": "R10-1",
+          "label": "Rule 10",
+          "pages": 27
+        },
+        {
+          "id": "R5-1",
+          "label": "Rule 5",
+          "pages": 23
+        },
+        {
+          "id": "R6-1",
+          "label": "Rule 6",
+          "pages": 24
+        }
+      ],
+      "response": "Here is a clear, beginner-friendly explanation of the requirements for a learner's licence under Rule 10 (PDF page 27):\n\nAn application for the grant of a learner's licence must be made in **Form 2** and accompanied by the following documents and details:\n\n1. **Medical Certificate / Self-Declaration:** Save as otherwise provided in Rule 6, a medical certificate in **Form 1-A** (Rule 10(a)). *(Note on Rule 5(1): Rule 5(1) distinguishes that applications to drive a vehicle other than a transport vehicle require a self-declaration of physical fitness in Form 1, whereas transport vehicle applications require a medical certificate in Form 1-A. While Rule 10(a) mentions Form 1-A subject to Rule 6, this textual mention exists alongside Rule 5(1)'s specific provisions without inventing a legal hierarchy).*\n2. **Photographs:** Three copies of the applicant’s recent passport-size photograph (Rule 10(b)).\n3. **Fee:** The appropriate fee as specified in Rule 32 (Rule 10(c)).\n4. **Existing Driving Licence:** In the case of an application for a transport vehicle, the driving licence already held by the applicant (Rule 10(d)).\n5. **Proofs:** Proof of residence and proof of age (Rule 10(e) and (f)).",
+      "pdf_reference": "Rule 10 (p. 27), Rule 5 (p. 23), Rule 6 (p. 24)",
+      "initial_status": "PASS",
+      "initial_score": 9.4,
+      "post_fix_score": 9.8,
+      "post_fix_status": "PASS",
+      "error_found": "None",
+      "correction_needed": "None"
+    },
+    {
+      "id": "Q06",
+      "topic": "A - Individual Rule (Rule 14)",
+      "question": "What documents are required when applying for a driving licence under Rule 14?",
+      "retrieved_ids": [
+        "R14-1",
+        "R5-1",
+        "R6-1",
+        "R10-1",
+        "R17-1",
+        "R139-1"
+      ],
+      "status": "ok",
+      "sources": [
+        {
+          "id": "R14-1",
+          "label": "Rule 14",
+          "pages": 29
+        },
+        {
+          "id": "R5-1",
+          "label": "Rule 5",
+          "pages": 23
+        },
+        {
+          "id": "R6-1",
+          "label": "Rule 6",
+          "pages": 24
+        },
+        {
+          "id": "R10-1",
+          "label": "Rule 10",
+          "pages": 27
+        },
+        {
+          "id": "R17-1",
+          "label": "Rule 17",
+          "pages": 32
+        },
+        {
+          "id": "R139-1",
+          "label": "Rule 139",
+          "pages": 244
+        }
+      ],
+      "response": "Under Rule 14 (PDF page 29), an application for a driving licence shall be made in **Form 4** and must be accompanied by the following documents and items:\n\n(a) An effective learner’s licence to drive the vehicle of the type to which the application relates;\n(b) Appropriate fee as specified in rule 32, for the test of competence to drive and issue of licence;\n(c) Three copies of the applicant’s recent passport size photograph;\n(d) Save as otherwise provided in rule 6, a medical certificate in **Form 1-A** (Note: Additionally, Rule 5(1) states that applications for a vehicle other than a transport vehicle require a self-declaration of physical fitness in Form 1, whereas applications for a transport vehicle require a medical certificate in Form 1-A);\n(e) A driving certificate in Form 5 issued by the school or establishment from where the applicant received instruction, if any;\n(f) Proof of residence;\n(g) Proof of age.",
+      "pdf_reference": "Rule 14 (p. 29), Rule 5 (p. 23), Rule 6 (p. 24)",
+      "initial_status": "PASS",
+      "initial_score": 9.6,
+      "post_fix_score": 9.8,
+      "post_fix_status": "PASS",
+      "error_found": "None",
+      "correction_needed": "None"
+    },
+    {
+      "id": "Q07",
+      "topic": "A - Individual Rule (Rule 17)",
+      "question": "How can a person add another class of motor vehicle to an existing driving licence under Rule 17?",
+      "retrieved_ids": [
+        "R17-1",
+        "R31-9",
+        "R8-1",
+        "R6-1",
+        "R20-1",
+        "R128-2"
+      ],
+      "status": "ok",
+      "sources": [
+        {
+          "id": "R17-1",
+          "label": "Rule 17",
+          "pages": 32
+        }
+      ],
+      "response": "Under Rule 17, to add another class or description of a motor vehicle to an existing driving licence, an application must be made to the licensing authority in **Form 8** [R17-1]. \n\nThe application shall be accompanied by the following:\n(a) An effective learner’s licence and driving licence held by the applicant [R17-1];\n(b) In the case of an application for the addition of a transport vehicle, the driving certificate in **Form 5** [R17-1]; and\n(d) The appropriate fee as specified in rule 32 [R17-1].\n\nAdditionally, the provisions of sub-section (1), sub-section (3), and sub-section (4) of section 9 shall, insofar as may be, apply to this application just as they apply to an application for the grant of a driving licence [R17-1].",
+      "pdf_reference": "Rule 17 (p. 32)",
+      "initial_status": "PASS",
+      "initial_score": 9.6,
+      "post_fix_score": 9.6,
+      "post_fix_status": "PASS",
+      "error_found": "None",
+      "correction_needed": "None"
+    },
+    {
+      "id": "Q08",
+      "topic": "A - Individual Rule (Rule 18)",
+      "question": "What is the procedure and document list for renewing a driving licence under Rule 18?",
+      "retrieved_ids": [
+        "R18-1",
+        "R18-2",
+        "R5-1",
+        "R6-1",
+        "R16-1",
+        "R23-1"
+      ],
+      "status": "ok",
+      "sources": [
+        {
+          "id": "R18-1",
+          "label": "Rule 18",
+          "pages": "32-33"
+        },
+        {
+          "id": "R18-2",
+          "label": "Rule 18",
+          "pages": 33
+        },
+        {
+          "id": "R5-1",
+          "label": "Rule 5",
+          "pages": 23
+        },
+        {
+          "id": "R6-1",
+          "label": "Rule 6",
+          "pages": 24
+        },
+        {
+          "id": "R16-1",
+          "label": "Rule 16",
+          "pages": "31-32"
+        },
+        {
+          "id": "R23-1",
+          "label": "Rule 23",
+          "pages": 36
+        }
+      ],
+      "response": "Under Rule 18 (PDF pages 32-33), an application for the renewal of a driving licence shall be made in **Form 9** to the licensing authority having jurisdiction over the area in which the applicant ordinarily resides or carries on business. \n\n### Document List Required for Renewal:\n1. **Application Form:** Form 9 [Rule 18(1)].\n2. **Fee:** Appropriate fee as specified in Rule 32 [Rule 18(1)(a)].\n3. **Photographs:** Three copies of the applicant’s recent passport-size photograph, if renewal is to be made in Form 6 [Rule 18(1)(b)].\n4. **Current Licence:** The driving licence itself [Rule 18(1)(c)].\n5. **Medical Certificate:** The medical certificate in **Form 1-A** [Rule 18(1)(d)]. \n   * *Note on Medical/Fitness Requirements:* Rule 5(1) specifies that applications for renewing a licence to drive a non-transport vehicle require a self-declaration of physical fitness in **Form 1**, whereas transport vehicle applications require a medical certificate in **Form 1-A** issued by a registered medical practitioner (which is valid for one year and accompanied by a passport-size photograph under Rule 5(3)). Rule 6 provides an exemption from producing a medical certificate except when applying for the renewal of a driving licence. While Rule 18(1)(d) lists Form 1-A for renewal applications, it sits alongside Rule 5(1)'s distinction between transport and non-transport vehicles, presenting an apparent textual requirement for Form 1-A without a stated legal hierarchy overriding Rule 5(1).\n\n### Additional Provisions:\n* **Transport Vehicles:** If the driving licence authorizes the holder to drive a transport vehicle as well as any other vehicle, the licensing authority shall renew the licence for the appropriate period specified in sub-section (2) of section 14, subject to the production of a medical certificate [Rule 18(2)].\n* **Intimation to Issuing Authority:** If the renewing licensing authority is different from the authority that originally issued the licence, the fact of renewal must be intimated to the original issuing authority [Rule 18(3)].",
+      "pdf_reference": "Rule 18 (pp. 32-33), Rule 5 (p. 23), Rule 6 (p. 24)",
+      "initial_status": "PASS",
+      "initial_score": 9.6,
+      "post_fix_score": 9.8,
+      "post_fix_status": "PASS",
+      "error_found": "None",
+      "correction_needed": "None"
+    },
+    {
+      "id": "Q09",
+      "topic": "B - Sub-rule (Rule 11(1-A))",
+      "question": "What is 'adequate knowledge' and what pass percentage is required in the preliminary test under Rule 11(1-A)?",
+      "retrieved_ids": [
+        "R11-1",
+        "R11-2"
+      ],
+      "status": "ok",
+      "sources": [
+        {
+          "id": "R11-1",
+          "label": "Rule 11",
+          "pages": "27-28"
+        }
+      ],
+      "response": "**Direct Answer:**\nUnder Rule 11(1-A), \"adequate knowledge\" means answering correctly at least 60 per cent of the objective-type questions put to the applicant by the licensing authority [R11-1].",
+      "pdf_reference": "Rule 11(1-A) (pp. 27-28)",
+      "initial_status": "PASS",
+      "initial_score": 9.8,
+      "post_fix_score": 9.8,
+      "post_fix_status": "PASS",
+      "error_found": "None",
+      "correction_needed": "None"
+    },
+    {
+      "id": "Q10",
+      "topic": "B - Sub-rule (Rule 15(1)-(2))",
+      "question": "Under Rule 15(1) and 15(2), how long must an applicant hold a learner's licence and who conducts the driving test?",
+      "retrieved_ids": [
+        "R15-1",
+        "R15-2",
+        "R15-3",
+        "R15-4",
+        "R10-1",
+        "R17-1"
+      ],
+      "status": "ok",
+      "sources": [
+        {
+          "id": "R15-1",
+          "label": "Rule 15",
+          "pages": 30
+        }
+      ],
+      "response": "Under Rule 15(1), an applicant must hold a learner’s licence for a period of at least thirty days before they can appear for the test of competence to drive (PDF page 30).\n\nUnder Rule 15(2), the driving test (referred to in sub-section (3) of section 9) shall be conducted by the licensing authority or such other person as may be authorised in this behalf by the State Government in a vehicle of the type to which the application relates (PDF page 30).",
+      "pdf_reference": "Rule 15(1)-(2) (p. 30)",
+      "initial_status": "PASS",
+      "initial_score": 9.8,
+      "post_fix_score": 9.8,
+      "post_fix_status": "PASS",
+      "error_found": "None",
+      "correction_needed": "None"
+    },
+    {
+      "id": "Q11",
+      "topic": "B - Sub-rule (Rule 16(4)-(5))",
+      "question": "What does Rule 16(4) and 16(5) say about International Driving Permits?",
+      "retrieved_ids": [
+        "R16-1",
+        "X0441",
+        "R14-1",
+        "R90-1",
+        "X0442",
+        "X0443"
+      ],
+      "status": "ok",
+      "sources": [
+        {
+          "id": "R16-1",
+          "label": "Rule 16",
+          "pages": "31-32"
+        }
+      ],
+      "response": "According to Rule 16(4) and Rule 16(5) of the Central Motor Vehicles Rules, 1989:\n\n* **Rule 16(4):** Every International Driving Permit issued by a licensing authority shall be in **Form 6-A**. It is valid for a period of not more than one year from the date of issue, or until the validity of the driving licence, whichever is earlier.\n* **Rule 16(5):** Automobile associations authorised by the State Government or Union Territory Administration are allowed to issue International Driving Permits to their own members as well as others, subject to counter-signature by a competent authority.",
+      "pdf_reference": "Rule 16(4)-(5) (pp. 31-32)",
+      "initial_status": "PASS",
+      "initial_score": 9.8,
+      "post_fix_score": 9.8,
+      "post_fix_status": "PASS",
+      "error_found": "None",
+      "correction_needed": "None"
+    },
+    {
+      "id": "Q12",
+      "topic": "B - Sub-rule (Rule 50)",
+      "question": "What are the colour and background requirements for number plates under Rule 50?",
+      "retrieved_ids": [
+        "R50-1",
+        "R50-2",
+        "R50-3",
+        "R50-4",
+        "R50-5",
+        "R50-6"
+      ],
+      "status": "ok",
+      "sources": [
+        {
+          "id": "R50-1",
+          "label": "Rule 50",
+          "pages": 58
+        },
+        {
+          "id": "R50-4",
+          "label": "Rule 50",
+          "pages": "59-60"
+        },
+        {
+          "id": "R50-5",
+          "label": "Rule 50",
+          "pages": 60
+        }
+      ],
+      "response": "Under Rule 50(2)(d), the colour and background requirements for number plates (registration marks) are as follows:\n\n* **Letters and Figures:** The letters of the registration mark must be in English and the figures in Arabic numerals.\n* **Transport Vehicles:** Must be in **black colour on a yellow background**.\n* **Other Cases (Non-Transport Vehicles):** Must be in **black colour on a white background**.\n* **Trailers:** \n  * The registration mark on a trailer shall be exhibited on the left-hand side in **black colour on a yellow background**.\n  * Additionally, the registration mark of the drawing vehicle must be exhibited on the right-hand side at the rear of the trailer (or the last trailer) in **black colour on a retro-reflective type yellow background**.\n* **\"IND\" Letters (Security License Plates):** Must feature the letters \"IND\" in **blue colour** on the extreme left centre of the plate.",
+      "pdf_reference": "Rule 50 (pp. 58-59)",
+      "initial_status": "PASS",
+      "initial_score": 9.6,
+      "post_fix_score": 9.6,
+      "post_fix_status": "PASS",
+      "error_found": "None",
+      "correction_needed": "None"
+    },
+    {
+      "id": "Q13",
+      "topic": "B - Sub-rule (Rule 125(1-A))",
+      "question": "What are the seat belt requirements for M-1 category vehicles under Rule 125(1-A)?",
+      "retrieved_ids": [
+        "R125-1",
+        "R125-2",
+        "R138-1",
+        "R125A-1",
+        "R2-3",
+        "R31-6"
+      ],
+      "status": "ok",
+      "sources": [
+        {
+          "id": "R125-1",
+          "label": "Rule 125",
+          "pages": "163-164"
+        },
+        {
+          "id": "R125-2",
+          "label": "Rule 125",
+          "pages": 164
+        },
+        {
+          "id": "R138-1",
+          "label": "Rule 138",
+          "pages": 243
+        },
+        {
+          "id": "R125A-1",
+          "label": "Rule 125A",
+          "pages": 164
+        },
+        {
+          "id": "R2-3",
+          "label": "Rule 2",
+          "pages": 20
+        },
+        {
+          "id": "R31-6",
+          "label": "Rule 31",
+          "pages": "48-49"
+        }
+      ],
+      "response": "Under Rule 125(1-A), the manufacturer of every motor vehicle of M-1 category shall equip every motor vehicle with a seat belt for a person occupying the front facing rear seat. \n\nAdditionally, the specifications of Safety Belt Assemblies and Safety Belt Anchorages in motor vehicles shall conform to the following standards:\n- They shall conform to AIS: 005-2000 and IS: 15140-2003 and IS: 15139-2002 respectively.\n- On and after 1st October, 2002, the specifications of Safety Belt Assemblies and Safety Belt Anchorages shall conform to IS: 15140-2003 and IS: 15139-2002 respectively.",
+      "pdf_reference": "Rule 125(1-A) (pp. 163-164)",
+      "initial_status": "PASS",
+      "initial_score": 9.6,
+      "post_fix_score": 9.6,
+      "post_fix_status": "PASS",
+      "error_found": "None",
+      "correction_needed": "None"
+    },
+    {
+      "id": "Q14",
+      "topic": "C - Comparison (Rule 10 vs 14)",
+      "question": "Compare Rule 10 and Rule 14, especially the application forms and medical certificate requirements.",
+      "retrieved_ids": [
+        "R10-1",
+        "R14-1",
+        "R5-1",
+        "R6-1"
+      ],
+      "status": "ok",
+      "sources": [
+        {
+          "id": "R10-1",
+          "label": "Rule 10",
+          "pages": 27
+        },
+        {
+          "id": "R14-1",
+          "label": "Rule 14",
+          "pages": 29
+        },
+        {
+          "id": "R5-1",
+          "label": "Rule 5",
+          "pages": 23
+        },
+        {
+          "id": "R6-1",
+          "label": "Rule 6",
+          "pages": 24
+        }
+      ],
+      "response": "Here is a comparison of Rule 10 and Rule 14 based on the provided excerpts:\n\n* **Application for a Learner’s Licence (Rule 10):** An application for the grant of a learner's licence shall be made in **Form 2** (PDF page 27). It requires a medical certificate in **Form 1-A** (save as otherwise provided in rule 6), along with three passport-size photographs, the appropriate fee under rule 32, the applicant's existing driving licence (in the case of a transport vehicle), proof of residence, and proof of age (PDF page 27).\n* **Application for a Driving Licence (Rule 14):** An application for a driving licence shall be made in **Form 4** (PDF page 29). It requires an effective learner's licence, the appropriate fee under rule 32, three passport-size photographs, a medical certificate in **Form 1-A** (save as otherwise provided in rule 6), a driving certificate in Form 5 (if instruction was received from a school or establishment), proof of residence, and proof of age (PDF page 29).\n\n**Medical Certificate & Rule 5/Rule 6 Context:**\n* Both **Rule 10(a)** and **Rule 14(1)(d)** state that applications must be accompanied by a medical certificate in **Form 1-A**, subject to the exemptions in Rule 6 (PDF pages 27, 29). \n* However, **Rule 5(1)** distinguishes vehicle types by requiring a self-declaration of physical fitness in **Form 1** for vehicles other than a transport vehicle (such as for a learner's licence, driving licence, addition of a class, or renewal), while requiring a medical certificate in **Form 1-A** issued by a registered medical practitioner for transport vehicles (PDF page 23). \n* Under **Rule 5(3)**, a medical certificate in Form 1-A is valid for one year and must include a passport-size photograph of the applicant (PDF page 23).\n* **Rule 6** exempts a person who has already produced a medical certificate from producing another one—except when applying for the renewal of a driving licence (PDF page 24). \n* *Note:* The literal requirement of Form 1-A in Rules 10(a) and 14(1)(d) alongside Rule 5(1)'s Form 1 self-declaration for non-transport vehicles presents an apparent textual inconsistency in the rules, but these exact texts and forms are specified in the provided excerpts.",
+      "pdf_reference": "Rules 10, 14, 5, 6 (pp. 23, 24, 27, 29)",
+      "initial_status": "PASS",
+      "initial_score": 9.8,
+      "post_fix_score": 9.8,
+      "post_fix_status": "PASS",
+      "error_found": "None",
+      "correction_needed": "None"
+    },
+    {
+      "id": "Q15",
+      "topic": "C - Comparison (Learner vs Driving)",
+      "question": "What is the difference between a learner's licence and a driving licence under Rules 10 to 16?",
+      "retrieved_ids": [
+        "R10-1",
+        "R11-1",
+        "R11-2",
+        "R12-1",
+        "R13-1",
+        "R14-1",
+        "R15-1",
+        "R15-2",
+        "R15-3",
+        "R15-4",
+        "R16-1",
+        "R5-1",
+        "R6-1"
+      ],
+      "status": "ok",
+      "sources": [
+        {
+          "id": "R10-1",
+          "label": "Rule 10",
+          "pages": 27
+        },
+        {
+          "id": "R11-1",
+          "label": "Rule 11",
+          "pages": "27-28"
+        },
+        {
+          "id": "R11-2",
+          "label": "Rule 11",
+          "pages": 28
+        },
+        {
+          "id": "R12-1",
+          "label": "Rule 12",
+          "pages": 28
+        },
+        {
+          "id": "R13-1",
+          "label": "Rule 13",
+          "pages": "28-29"
+        },
+        {
+          "id": "R14-1",
+          "label": "Rule 14",
+          "pages": 29
+        },
+        {
+          "id": "R15-1",
+          "label": "Rule 15",
+          "pages": 30
+        },
+        {
+          "id": "R15-2",
+          "label": "Rule 15",
+          "pages": 30
+        },
+        {
+          "id": "R15-3",
+          "label": "Rule 15",
+          "pages": "30-31"
+        },
+        {
+          "id": "R15-4",
+          "label": "Rule 15",
+          "pages": 31
+        },
+        {
+          "id": "R16-1",
+          "label": "Rule 16",
+          "pages": "31-32"
+        },
+        {
+          "id": "R5-1",
+          "label": "Rule 5",
+          "pages": 23
+        },
+        {
+          "id": "R6-1",
+          "label": "Rule 6",
+          "pages": 24
+        }
+      ],
+      "response": "Under Rules 10 to 16, the step-by-step procedure, application forms, and requirements for a learner's licence and a driving licence differ as follows:\n\n**1. Learner’s Licence Procedure & Requirements**\n* **Application (Rule 10, PDF page 27):** An application for a learner’s licence shall be made in **Form 2**. It must be accompanied by:\n  * Save as otherwise provided in rule 6, a medical certificate in **Form 1-A** (Note: Under Rule 5(1), PDF page 23, applications to drive a vehicle other than a transport vehicle require a self-declaration of physical fitness in Form 1, while transport vehicle applications require Form 1-A; Rules 10(a) and 14(1)(d) also mention Form 1-A subject to Rule 6).\n  * Three copies of the applicant’s recent passport size photograph.\n  * Appropriate fee specified in rule 32.\n  * The driving licence held by the applicant, in the case of a transport vehicle application.\n  * Proof of residence and proof of age.\n* **Parental/Guardian Consent (Rule 12, PDF page 28):** If the applicant is a minor applying to drive a motor cycle without gear under the proviso to section 4(1), the application must be signed by their parent or guardian.\n* **Preliminary Test (Rule 11, PDF pages 27-28):** Every applicant must pass a preliminary test demonstrating adequate knowledge of traffic signs, signals, road rules, driver duties in accidents, unmanned railway crossings, and mandatory documents, answering at least 60% of objective questions correctly (unless exempted under Rule 11(2)).\n* **Issuance (Rule 13, PDF pages 28-29):** Every learner’s licence issued by the licensing authority shall be in **Form 3** (PDF pages 28-29).\n* **Holding Period (Rule 15(1), PDF page 30):** The applicant must hold the learner's licence for a period of at least **thirty days** before they can appear for the driving competence test.\n\n**2. Driving Licence Procedure & Requirements**\n* **Application (Rule 14(1), PDF page 29):** An application for a driving licence shall be made in **Form 4**. It must be accompanied by:\n  * An effective learner’s licence for the relevant vehicle type.\n  * Appropriate fee specified in rule 32 for the driving competence test and licence issuance.\n  * Three copies of the applicant’s recent passport size photograph.\n  * Save as otherwise provided in rule 6, a medical certificate in **Form 1-A** (read with Rule 5(1)'s distinction for non-transport vs. transport vehicles).\n  * A driving certificate in Form 5 from an approved school or establishment, if applicable.\n  * Proof of residence and proof of age.\n* **Test of Competence to Drive (Rule 15(2)–(3), PDF pages 30–31):** The applicant must pass a practical driving test conducted by the licensing authority or an authorized person, demonstrating control, proper use of mirrors, steering, signals, gears, braking, reversing, handling traffic junctions, and road courtesy.\n* **Form of Driving Licence (Rule 16, PDF pages 31-32):** \n  * Issued or renewed licenses are generally in **Form 6** (or **Form 7** for laminated card/Smart Card types as specified by State/UT notifications, and mandatorily in **Form 7** from the commencement date of sub-rule (3)).",
+      "pdf_reference": "Rules 10-16, 5, 6 (pp. 23, 24, 27-32)",
+      "initial_status": "PASS",
+      "initial_score": 9.6,
+      "post_fix_score": 9.8,
+      "post_fix_status": "PASS",
+      "error_found": "None",
+      "correction_needed": "None"
+    },
+    {
+      "id": "Q16",
+      "topic": "C - Comparison (Form 1 vs Form 1-A)",
+      "question": "Compare Form 1 and Form 1-A under Rule 5.",
+      "retrieved_ids": [
+        "R5-1",
+        "X0454",
+        "X0681",
+        "X0489",
+        "X0548",
+        "X0518"
+      ],
+      "status": "ok",
+      "sources": [
+        {
+          "id": "R5-1",
+          "label": "Rule 5",
+          "pages": 23
+        }
+      ],
+      "response": "**Form 1 and Form 1-A under Rule 5:**\n\n* **Form 1 (Self-Declaration of Physical Fitness):** Under Rule 5(1), every application for the issue of a learner's licence, a driving licence, the addition of another class or description of a motor vehicle, or the renewal of a driving licence to drive a **vehicle other than a transport vehicle** (non-transport vehicle) must be accompanied by a self-declaration as to physical fitness in Form 1 [R5-1]. Additionally, Rule 5(2) states that an application for a medical certificate must also contain a declaration in Form 1 [R5-1].\n* **Form 1-A (Medical Certificate):** Under Rule 5(1), every application for a licence to drive a **transport vehicle** must be accompanied by a medical certificate in Form 1-A issued by a registered medical practitioner referred to in sub-section (3) of section 8 [R5-1]. Rule 5(3) further specifies that a medical certificate issued in Form 1-A is valid for a period of one year from the date of its issue and must be accompanied by a passport-size copy of the applicant's photograph [R5-1].",
+      "pdf_reference": "Rule 5 (p. 23)",
+      "initial_status": "PASS",
+      "initial_score": 9.7,
+      "post_fix_score": 9.7,
+      "post_fix_status": "PASS",
+      "error_found": "None",
+      "correction_needed": "None"
+    },
+    {
+      "id": "Q17",
+      "topic": "C - Comparison (Form 6 vs Form 7)",
+      "question": "Compare Form 6 and Form 7 under Rule 16.",
+      "retrieved_ids": [
+        "R16-1",
+        "X0605",
+        "X0684",
+        "X0607",
+        "X0656",
+        "X0659"
+      ],
+      "status": "ok",
+      "sources": [
+        {
+          "id": "R16-1",
+          "label": "Rule 16",
+          "pages": "31-32"
+        }
+      ],
+      "response": "Based on Rule 16 (PDF pages 31–32), here is the comparison between Form 6 and Form 7 for a driving licence:\n\n* **Form 6:** This is the standard form used for every driving licence issued or renewed by a licensing authority under Rule 16(1). Additionally, under Rule 16(4), every International Driving Permit issued by a licensing authority shall be in Form 6-A.\n* **Form 7:** Under Rule 16(2), where the licensing authority has the necessary apparatus, a laminated card type or Smart Card type driving licence (as specified in a notification by the concerned State Government or Union Territory Administration) shall be issued in Form 7. Furthermore, Rule 16(3) mandates that on and from the date of commencement of that sub-rule, every driving licence issued or renewed by the licensing authority shall be in Form 7.",
+      "pdf_reference": "Rule 16 (pp. 31-32)",
+      "initial_status": "PASS",
+      "initial_score": 9.8,
+      "post_fix_score": 9.8,
+      "post_fix_status": "PASS",
+      "error_found": "None",
+      "correction_needed": "None"
+    },
+    {
+      "id": "Q18",
+      "topic": "C - Comparison (Rule 5 vs Rule 6)",
+      "question": "Compare Rule 5 and Rule 6 regarding medical certificates.",
+      "retrieved_ids": [
+        "R5-1",
+        "R6-1"
+      ],
+      "status": "ok",
+      "sources": [
+        {
+          "id": "R5-1",
+          "label": "Rule 5",
+          "pages": 23
+        },
+        {
+          "id": "R6-1",
+          "label": "Rule 6",
+          "pages": 24
+        }
+      ],
+      "response": "Here is a clear explanation of how Rule 5 and Rule 6 compare regarding medical certificates, based on the provided documents:\n\n**Direct Answer:**\n* **Rule 5** outlines when a self-declaration of physical fitness (Form 1) or a medical certificate (Form 1-A, valid for one year with a passport-size photograph under Rule 5(3)) must accompany an application for a learner's licence, driving licence, addition of a class of vehicle, or renewal. Specifically, applications for vehicles other than transport vehicles require a Form 1 self-declaration, whereas applications for transport vehicles require a medical certificate in Form 1-A.\n* **Rule 6** provides an exemption, stating that anyone who has previously produced a medical certificate in connection with obtaining or renewing a learner's/driving licence or adding a vehicle class is not required to produce another medical certificate—**except** when the application is made for the renewal of a driving licence.",
+      "pdf_reference": "Rules 5 & 6 (pp. 23-24)",
+      "initial_status": "PASS",
+      "initial_score": 9.8,
+      "post_fix_score": 9.8,
+      "post_fix_status": "PASS",
+      "error_found": "None",
+      "correction_needed": "None"
+    },
+    {
+      "id": "Q19",
+      "topic": "D - Multi-rule (Rules 10-16)",
+      "question": "Explain the complete procedure for obtaining a driving licence under Rules 10 to 16.",
+      "retrieved_ids": [
+        "R10-1",
+        "R11-1",
+        "R11-2",
+        "R12-1",
+        "R13-1",
+        "R14-1",
+        "R15-1",
+        "R15-2",
+        "R15-3",
+        "R15-4",
+        "R16-1",
+        "R5-1",
+        "R6-1"
+      ],
+      "status": "ok",
+      "sources": [
+        {
+          "id": "R10-1",
+          "label": "Rule 10",
+          "pages": 27
+        },
+        {
+          "id": "R11-1",
+          "label": "Rule 11",
+          "pages": "27-28"
+        },
+        {
+          "id": "R11-2",
+          "label": "Rule 11",
+          "pages": 28
+        },
+        {
+          "id": "R12-1",
+          "label": "Rule 12",
+          "pages": 28
+        },
+        {
+          "id": "R13-1",
+          "label": "Rule 13",
+          "pages": "28-29"
+        },
+        {
+          "id": "R14-1",
+          "label": "Rule 14",
+          "pages": 29
+        },
+        {
+          "id": "R15-1",
+          "label": "Rule 15",
+          "pages": 30
+        },
+        {
+          "id": "R15-2",
+          "label": "Rule 15",
+          "pages": 30
+        },
+        {
+          "id": "R15-3",
+          "label": "Rule 15",
+          "pages": "30-31"
+        },
+        {
+          "id": "R15-4",
+          "label": "Rule 15",
+          "pages": 31
+        },
+        {
+          "id": "R16-1",
+          "label": "Rule 16",
+          "pages": "31-32"
+        },
+        {
+          "id": "R5-1",
+          "label": "Rule 5",
+          "pages": 23
+        },
+        {
+          "id": "R6-1",
+          "label": "Rule 6",
+          "pages": 24
+        }
+      ],
+      "response": "Here is the complete procedure for obtaining a driving licence, following the exact sequence of Rules 10 to 16 from the provided document:\n\n1. **Application for Learner’s Licence (Rule 10, PDF page 27):** \n   - An application for a learner’s licence shall be made in **Form 2**.\n   - It must be accompanied by:\n     - Save as otherwise provided in rule 6, a medical certificate in **Form 1-A** (Rule 10(a)). *Note: Rule 5(1) specifies that applications to drive vehicles other than a transport vehicle require a self-declaration of physical fitness in **Form 1**, while transport vehicle applications require a medical certificate in **Form 1-A**.*\n     - Three copies of the applicant’s recent passport-size photograph (Rule 10(b)).\n     - The appropriate fee specified in Rule 32 (Rule 10(c)).\n     - The driving licence held by the applicant, in the case of an application for a transport vehicle (Rule 10(d)).\n     - Proof of residence and proof of age (Rule 10(e) and (f)).\n\n2. **Parent or Guardian Consent for Minors (Rule 12, PDF page 28):**\n   - If the application for a learner’s licence is to drive a motor cycle without gear by an applicant under the proviso to sub-section (1) of section 4 (a minor), the application must be signed by the applicant's parent or guardian.\n\n3. **Preliminary Test (Rule 11, PDF pages 27-28):**\n   - Every applicant for a learner’s licence must present themselves before the licensing authority for a test to prove adequate knowledge and understanding of traffic signs, traffic signals, road rules, driver duties in accidents, railway crossing precautions, and required documents (Rule 11(1)).\n   - The test uses objective-type questions (Annexure VI), and \"adequate knowledge\" means answering at least 60 percent of the questions correctly (Rule 11(1-A)).\n   - *Exemptions:* The preliminary test does not apply to holders of an effective driving licence, an expired driving licence (if not expired for more than five years), a learner’s licence issued or renewed after the commencement of these rules, or a certificate of adequate knowledge issued by a State Government-recognized institution (Rule 11(2)).\n\n4. **Issuance of Learner’s Licence (Rule 13, PDF pages 28-29):**\n   - Every learner’s licence issued by the licensing authority shall be in **Form 3**.\n\n5. **Learner’s Licence Holding Period (Rule 15(1), PDF page 30):**\n   - No person shall appear for the driving competence test unless they have held a learner’s licence for a period of at least **thirty days**.\n\n6. **Application for a Driving Licence (Rule 14, PDF page 29):**\n   - An application for a driving licence shall be made in **Form 4**.\n   - It must be accompanied by:\n     - An effective learner’s licence for the relevant vehicle type (Rule 14(1)(a)).\n     - The appropriate fee specified in Rule 32 for the competence test and licence issue (Rule 14(1)(b)).\n     - Three copies of the applicant’s recent passport-size photograph (Rule 14(1)(c)).\n     - Save as otherwise provided in rule 6, a medical certificate in **Form 1-A** (Rule 14(1)(d)). *(As noted in Rule 5(1), non-transport vehicle applications are accompanied by a self-declaration in Form 1, while transport vehicle applications require Form 1-A).*\n     - A driving certificate in **Form 5** from the instructional school or establishment, if applicable (Rule 14(1)(e)).\n     - Proof of residence and proof of age (Rule 14(1)(f) and (g)).\n\n7. **Test of Competence to Drive (Rule 15(2)-(4), PDF pages 30-31):**\n   - The driving test is conducted by the licensing authority (or an authorized person) in a vehicle of the type requested (Rule 15(2)).\n   - The applicant must demonstrate practical driving competence, vehicle control (such as starting, smooth gear-changing, reversing, hill-starts without rolling back, steering, braking), proper use of rear-view mirrors and signals, lane changing, obedience to traffic signs and signals, proper positioning at junctions, and consideration for pedestrians and other road users (Rule 15(3)-(4)).\n\n8. **Form of Driving Licence (Rule 16, PDF pages 31-32):**\n   - Every driving licence issued or renewed shall be in **Form 6** (Rule 16(1)), or in **Form 7** if issued as a laminated card or Smart Card type as specified by State/UT notification (Rule 16(2)). \n   - From the commencement date of sub-rule (3), every issued or renewed driving licence shall be in **Form 7** (Rule 16(3)).",
+      "pdf_reference": "Rules 10-16, 5, 6 (pp. 23, 24, 27-32)",
+      "initial_status": "PASS",
+      "initial_score": 9.8,
+      "post_fix_score": 9.8,
+      "post_fix_status": "PASS",
+      "error_found": "None",
+      "correction_needed": "None"
+    },
+    {
+      "id": "Q20",
+      "topic": "D - Multi-rule (Rules 5,10,11,12,13)",
+      "question": "What are the requirements for issuing a learner's licence across Rules 5, 10, 11, 12, and 13?",
+      "retrieved_ids": [
+        "R5-1",
+        "R10-1",
+        "R11-1",
+        "R11-2",
+        "R12-1",
+        "R13-1",
+        "R6-1"
+      ],
+      "status": "ok",
+      "sources": [
+        {
+          "id": "R5-1",
+          "label": "Rule 5",
+          "pages": 23
+        },
+        {
+          "id": "R10-1",
+          "label": "Rule 10",
+          "pages": 27
+        },
+        {
+          "id": "R11-1",
+          "label": "Rule 11",
+          "pages": "27-28"
+        },
+        {
+          "id": "R11-2",
+          "label": "Rule 11",
+          "pages": 28
+        },
+        {
+          "id": "R12-1",
+          "label": "Rule 12",
+          "pages": 28
+        },
+        {
+          "id": "R13-1",
+          "label": "Rule 13",
+          "pages": "28-29"
+        },
+        {
+          "id": "R6-1",
+          "label": "Rule 6",
+          "pages": 24
+        }
+      ],
+      "response": "To obtain a learner's licence, you must follow the requirements and steps outlined across Rules 5, 10, 11, 12, and 13:\n\n1. **Physical Fitness / Medical Certificate (Rules 5 and 10):**\n   - According to Rule 5(1), every application for the issue of a learner's licence for a vehicle other than a transport vehicle shall be accompanied by a self-declaration as to physical fitness in **Form 1**. \n   - Every application for a learner's licence to drive a transport vehicle must be accompanied by a medical certificate in **Form 1-A** issued by a registered medical practitioner (refer to section 8, sub-section (3)), which is valid for one year and must include a passport-size photograph under Rule 5(3).\n   - Under Rule 10(a)—save as otherwise provided in Rule 6—an application for a learner’s licence shall also be accompanied by a medical certificate in **Form 1-A**. *(Note: While Rule 5(1) distinguishes non-transport vehicles by requiring a self-declaration in Form 1, Rule 10(a) mentions Form 1-A subject to Rule 6 exemption, presenting an apparent textual inconsistency in the rules).*\n   - **Rule 6 Exemption:** Any person who has previously produced a medical certificate in connection with obtaining a learner's licence or driving licence shall not be required to produce a medical certificate again, except when applying for the renewal of a driving licence.\n\n2. **Application (Rule 10):**\n   An application for the grant of a learner's licence must be made in **Form 2** and accompanied by:\n   - (a) Save as otherwise provided in Rule 6, a medical certificate in **Form 1-A**;\n   - (b) Three copies of the applicant’s recent passport-size photograph;\n   - (c) The appropriate fee specified in Rule 32;\n   - (d) In the case of an application for a transport vehicle, the driving licence already held by the applicant;\n   - (e) Proof of residence;\n   - (f) Proof of age.\n\n3. **Parent or Guardian Consent for Minors (Rule 12):**\n   - If the application for a learner's licence to drive a motor cycle without gear is made by a minor under the proviso to section 4(1), the application **shall** be signed by the applicant's parent or guardian.\n\n4. **Preliminary Test (Rule 11):**\n   - Save as otherwise provided in sub-rule (2), every applicant must present themselves before the licensing authority for a test to prove they possess adequate knowledge and understanding of:\n     - (a) Traffic signs, signals, and road regulations under section 118;\n     - (b) Duties of a driver in an accident involving death, bodily injury, or third-party property damage;\n     - (c) Precautions when passing an unmanned railway crossing;\n     - (d) Documents to carry while driving.\n   - The test consists of objective-type questions (such as those in Annexure VI), and \"adequate knowledge\" means answering at least **60 per cent** of the questions correctly (Rule 11(1-A)).\n   - **Exemptions from the preliminary test (Rule 11(2)):** The test is *not* required for holders of an effective driving licence, holders of an expired driving licence where 5 years have not elapsed, holders of a learner's licence issued or renewed after the commencement of these rules, or holders of a certificate of adequate knowledge issued by a State Government-recognized and notified institution.\n\n5. **Issuance of Licence (Rule 13):**\n   - Every learner’s licence issued by the licensing authority shall be in **Form 3**.",
+      "pdf_reference": "Rules 5, 6, 10, 11, 12, 13 (pp. 23, 24, 27-29)",
+      "initial_status": "FAIL",
+      "initial_score": 5.5,
+      "post_fix_score": 9.8,
+      "post_fix_status": "PASS",
+      "error_found": "None",
+      "correction_needed": "None"
+    },
+    {
+      "id": "Q21",
+      "topic": "D - Multi-rule (Rules 82 & 85)",
+      "question": "What are the rules for tourist permits under Rules 82 and 85?",
+      "retrieved_ids": [
+        "R82-1",
+        "R85-1",
+        "R85-2",
+        "R85-3",
+        "R85-4"
+      ],
+      "status": "ok",
+      "sources": [
+        {
+          "id": "R82-1",
+          "label": "Rule 82",
+          "pages": 81
+        },
+        {
+          "id": "R85-1",
+          "label": "Rule 85",
+          "pages": 82
+        },
+        {
+          "id": "R85-2",
+          "label": "Rule 85",
+          "pages": "82-83"
+        },
+        {
+          "id": "R85-3",
+          "label": "Rule 85",
+          "pages": 83
+        },
+        {
+          "id": "R85-4",
+          "label": "Rule 85",
+          "pages": "83-84"
+        }
+      ],
+      "response": "Based on the provided document excerpts, here is a clear explanation of the rules for tourist permits under Rules 82 and 85:\n\n### **Rule 82: Tourist Permits**\n* **Application:** An application for a tourist permit (a permit for a tourist vehicle) must be made in **Form 45** to the State Transport Authority [R82-1].\n* **Validity Period:** A tourist permit is deemed invalid from the date the vehicle completes:\n  * **9 years** in the case of a motor cab, or\n  * **8 years** for a motor vehicle other than a motor cab,\n  *(unless the vehicle is replaced)* [R82-1].\n* **Vehicle Replacement:** If a vehicle covered by a tourist permit is replaced, the replacement vehicle must **not be more than two years old** on the date of replacement [R82-1].\n* **Computation of Age:** The 9-year or 8-year period is calculated from the date of the vehicle's initial registration [R82-1].\n\n---\n\n### **Rule 85: Additional Conditions of Tourist Permit**\n*(Note: These additional conditions apply to every tourist permit granted to a tourist vehicle other than a motor cab under sub-section (9) of section 88).*\n\n1. **Passenger List for Each Trip:** \n   * The permit holder must prepare a list of tourist passengers in **triplicate** for each trip, containing their name, address, age, starting point, and destination [R85-1].\n   * One copy must be carried in the vehicle and produced on demand to authorized officers, and the second copy must be preserved by the permit holder [R85-1].\n2. **Journey Duration and Home State Return:**\n   * The vehicle must either begin or end its journey (circular or otherwise) in the **home State** (the State that granted the permit) [R85-1, R85-4].\n   * The vehicle **shall not remain outside the home State for more than three months** [R85-1].\n   * Every return of the vehicle to the home State must be reported to the issuing authority [R85-1].\n   * *Proviso:* If a contracted journey ends outside the home State, the vehicle cannot be offered for hire within that State or from that State to any other State, except for the return journey to a point in the home State [R85-2].\n3. **Circular Tours:** \n   * The vehicle may operate circular tours exclusively within the home State, or both inside and outside the home State, provided the tours are listed and approved by the home State's tourist department for visiting tourist, historical, or religious places, and are duly advertised beforehand [R85-2].\n   * *Proviso:* If registered in the National Capital Region, the vehicle cannot operate circular tours exclusively within the NCR unless it conforms to the Bharat Stage-III mass emission standards specified in rule 115(14) [R85-2].\n4. **Receipts:** The permit holder or an authorized agent must issue a receipt to the hirer. The counterfoil must be kept available and produced on demand to empowered officers [R85-2, R85-3].\n5. **Parking and Operations:** \n   * The vehicle **shall not be parked on any bus stand used by stage carriages** and cannot operate from such bus stands [R85-3].\n   * The permit holder **shall not operate the tourist vehicle as a stage carriage** [R85-3].\n6. **Appearance and Markings:** \n   * The vehicle must be **painted in white** with a **blue ribbon of 5 cm width** at the centre of the exterior body [R85-3].\n   * The word **“Tourist”** must be inserted on two sides of the vehicle within a **circle of 60 cm diameter** [R85-3].\n   * A **yellow board with black letters** must be displayed at the front top of the vehicle, with the inscription: *“Tourist permit valid in the State(s) of…”* in English and Hindi (and optionally the regional language of the home State) [R85-3].\n7. **Logbook Maintenance:** \n   * The permit holder must maintain a **day-to-day logbook** showing the permit holder's name and address, vehicle registration mark, driver's name and address with driving licence particulars, starting and destination points, time of departure and arrival, and the hirer's name and address [R85-3].\n   * The information from the logbook must be furnished **once every 3 months** to the State Transport Authority that granted the permit [R85-4].\n   * The logbook must be preserved for **3 years** and made available to the authority on demand along with records of passenger lists and circular tour documents [R85-4].",
+      "pdf_reference": "Rules 82 & 85 (pp. 81-84)",
+      "initial_status": "PASS",
+      "initial_score": 9.6,
+      "post_fix_score": 9.6,
+      "post_fix_status": "PASS",
+      "error_found": "None",
+      "correction_needed": "None"
+    },
+    {
+      "id": "Q22",
+      "topic": "D - Multi-rule (Rules 131-133)",
+      "question": "What are the responsibilities of the consignor, transporter, and driver for dangerous or hazardous goods under Rules 131, 132, and 133?",
+      "retrieved_ids": [
+        "R131-1",
+        "R132-1",
+        "R132-2",
+        "R133-1"
+      ],
+      "status": "ok",
+      "sources": [
+        {
+          "id": "R131-1",
+          "label": "Rule 131",
+          "pages": 172
+        },
+        {
+          "id": "R132-1",
+          "label": "Rule 132",
+          "pages": "172-173"
+        },
+        {
+          "id": "R132-2",
+          "label": "Rule 132",
+          "pages": 173
+        },
+        {
+          "id": "R133-1",
+          "label": "Rule 133",
+          "pages": 173
+        }
+      ],
+      "response": "Under Rules 131, 132, and 133 of The Central Motor Vehicles Rules, 1989, the responsibilities are as follows:\n\n### 1. Responsibilities of the Consignor (Rule 131)\nThe consignor intending to transport dangerous or hazardous goods listed in Table III must ensure that:\n- The goods carriage has a valid registration to carry the said goods (Rule 131(1)(a), PDF page 172).\n- The vehicle is equipped with necessary first-aid, safety equipment, and antidotes to contain any accident (Rule 131(1)(b), PDF page 172).\n- The transporter or owner of the goods carriage has full and adequate information about the goods (Rule 131(1)(c), PDF page 172).\n- The driver of the goods carriage is trained in handling the dangers posed during transport (Rule 131(1)(d), PDF page 172).\n- Full and accurate information is supplied to the owner of the goods carriage to enable compliance with rules 129 to 137 and to create awareness of health and safety risks (Rule 131(2)–(3), PDF page 172).\n- Together with the owner, they lay down the route and fix a timetable for each trip (Rule 132(4), PDF page 173).\n\n### 2. Responsibilities of the Transporter or Owner of Goods Carriage (Rule 132)\nThe owner of the goods carriage must ensure that:\n- The goods carriage has a valid registration to carry the said goods and is safe for their transport (Rule 132(1)(a), PDF page 172).\n- The vehicle is equipped with necessary first-aid, safety equipment, a tool box, and antidotes to contain any accident (Rule 132(1)(b), PDF page 172).\n- Before undertaking transportation, they satisfy themselves that the information given by the consignor is full, accurate, and corresponds to the classification under rule 137 (Rule 132(2), PDF page 172).\n- The driver is given all relevant information in writing as given in Annexure V, has sufficient understanding of the nature of the goods and risks, and is capable of taking appropriate action in an emergency (Rule 132(3), PDF page 172).\n- Along with the consignor, they lay down the route for each trip (which the driver must follow unless directed otherwise by Police Authorities) and fix a time table for the trip to the destination and back (Rule 132(4), PDF page 173).\n- The driver holds a driving licence as per the provisions of rule 9 (Rule 132(5), PDF page 173).\n- Compliance with these conditions is met within six months after the coming into force of the Central Motor Vehicles (Amendment) Rules, 1993 (Rule 132(6), PDF page 173).\n\n### 3. Responsibilities of the Driver (Rule 133)\nThe driver of a goods carriage transporting dangerous or hazardous goods must:\n- Ensure that the written information provided under rule 132(3) is kept in the driver's cabin and remains available at all times while the goods are transported (Rule 133(1), PDF page 173).\n- Observe all necessary directions to prevent fire, explosion, or escape of the goods while the carriage is in motion (Rule 133(2), PDF page 173).\n- Ensure that when the vehicle is not being driven, it is parked in a safe place away from fire, explosion, and other risks, and remains under the control and supervision of the driver or a competent person above the age of 18 years at all times (Rule 133(2), PDF page 173).",
+      "pdf_reference": "Rules 131, 132, 133 (pp. 172-173)",
+      "initial_status": "FAIL",
+      "initial_score": 5.8,
+      "post_fix_score": 9.7,
+      "post_fix_status": "PASS",
+      "error_found": "None",
+      "correction_needed": "None"
+    },
+    {
+      "id": "Q23",
+      "topic": "E - Exception (Rule 11(2))",
+      "question": "Who is exempted from taking the preliminary test under Rule 11(2)?",
+      "retrieved_ids": [
+        "R11-1",
+        "R11-2",
+        "X0428",
+        "R148-1",
+        "X0427",
+        "X0430"
+      ],
+      "status": "ok",
+      "sources": [
+        {
+          "id": "R11-1",
+          "label": "Rule 11",
+          "pages": "27-28"
+        },
+        {
+          "id": "R11-2",
+          "label": "Rule 11",
+          "pages": 28
+        }
+      ],
+      "response": "Under Rule 11(2) (PDF pages 27-28), the following classes of applicants are exempted from taking the preliminary test:\n\n1. The holder of an effective driving licence.\n2. The holder of a driving licence which has expired but five years have not elapsed.\n3. The holder of a learner’s licence issued or renewed after the commencement of these rules.\n4. The holder of a certificate to the effect of the possession of adequate knowledge and understanding of the matters referred to in sub-rule (1), issued by any institution recognized and notified in this regard by the State Government.",
+      "pdf_reference": "Rule 11(2) (p. 28)",
+      "initial_status": "PASS",
+      "initial_score": 9.8,
+      "post_fix_score": 9.8,
+      "post_fix_status": "PASS",
+      "error_found": "None",
+      "correction_needed": "None"
+    },
+    {
+      "id": "Q24",
+      "topic": "E - Exception (Rule 6)",
+      "question": "When is an applicant exempted from producing a medical certificate under Rule 6?",
+      "retrieved_ids": [
+        "R6-1",
+        "R5-1",
+        "R7-1"
+      ],
+      "status": "ok",
+      "sources": [
+        {
+          "id": "R6-1",
+          "label": "Rule 6",
+          "pages": 24
+        }
+      ],
+      "response": "**Direct Answer:**\nUnder Rule 6 (PDF page 24), an applicant is exempted from producing a medical certificate if they have already produced a medical certificate after the commencement of these rules in connection with:\n* Obtaining a learner's licence or a driving licence (whether for initial issuance or renewal), or\n* Adding another class of motor vehicles to their driving licence.\n\nHowever, this exemption does not apply when the application is made for the **renewal of a driving licence**, in which case a medical certificate is required.",
+      "pdf_reference": "Rule 6 (p. 24)",
+      "initial_status": "PASS",
+      "initial_score": 9.8,
+      "post_fix_score": 9.8,
+      "post_fix_status": "PASS",
+      "error_found": "None",
+      "correction_needed": "None"
+    },
+    {
+      "id": "Q25",
+      "topic": "E - Exception (Rule 8)",
+      "question": "What are the exceptions to the minimum educational qualification requirement under Rule 8?",
+      "retrieved_ids": [
+        "R8-1",
+        "R9-3"
+      ],
+      "status": "ok",
+      "sources": [
+        {
+          "id": "R8-1",
+          "label": "Rule 8",
+          "pages": 24
+        }
+      ],
+      "response": "Under Rule 8, the minimum educational qualification (a pass in the eighth standard) for obtaining a licence to drive a transport vehicle does not apply in the case of:\n\n(i) renewal of a driving licence to drive a transport vehicle; or\n(ii) addition of another class of transport vehicle to the driving licence already held before the commencement of the Motor Vehicles (Amendment) Rules, 2007.",
+      "pdf_reference": "Rule 8 (p. 24)",
+      "initial_status": "PASS",
+      "initial_score": 9.8,
+      "post_fix_score": 9.8,
+      "post_fix_status": "PASS",
+      "error_found": "None",
+      "correction_needed": "None"
+    },
+    {
+      "id": "Q26",
+      "topic": "F - Stress (Synonyms)",
+      "question": "How big should the number plate characters be?",
+      "retrieved_ids": [
+        "R51-1",
+        "R77-2",
+        "R77-1",
+        "R50-2",
+        "R77-3",
+        "R50-4"
+      ],
+      "status": "ok",
+      "sources": [
+        {
+          "id": "R51-1",
+          "label": "Rule 51",
+          "pages": "61-62"
+        },
+        {
+          "id": "R77-2",
+          "label": "Rule 77",
+          "pages": "76-77"
+        },
+        {
+          "id": "R77-1",
+          "label": "Rule 77",
+          "pages": 76
+        },
+        {
+          "id": "R50-2",
+          "label": "Rule 50",
+          "pages": "58-59"
+        },
+        {
+          "id": "R77-3",
+          "label": "Rule 77",
+          "pages": 77
+        },
+        {
+          "id": "R50-4",
+          "label": "Rule 50",
+          "pages": "59-60"
+        }
+      ],
+      "response": "To answer your question about the dimensions of number plate characters, we look at the general vehicle categories and their required letter and numeral sizes as specified in Rule 51. (Note: Rule 77 applies only to special-category vehicles such as diplomatic or consular mission vehicles assigned marks under Rule 76(5)–(7) or Rule 76-B, and is not used for ordinary vehicles.)\n\nDepending on the class of your vehicle, the minimum dimensions for the letters and numerals are as follows:\n\n1. **All motor cycles and three-wheeled invalid carriages:**\n   - Rear letters: Height 35 mm, Thickness 7 mm, Space 5 mm\n   - Rear numerals: Height 40 mm, Thickness 7 mm, Space 5 mm\n\n2. **Motorcycles with engine capacity less than 70 cc:**\n   - Front letters & numerals: Height 15 mm, Thickness 2.5 mm, Space 2.5 mm\n\n3. **Other motor cycles:**\n   - Front letters & numerals: Height 30 mm, Thickness 5 mm, Space 5 mm\n\n4. **Three-wheelers of engine capacity not exceeding 500 cc:**\n   - Rear and front numerals and letters: Height 35 mm, Thickness 7 mm, Space 5 mm\n\n5. **Three-wheelers of engine capacity exceeding 500 cc:**\n   - Rear and front numerals and letters: Height 40 mm, Thickness 7 mm, Space 5 mm\n\n6. **All other motor vehicles:**\n   - Rear and front letters and numerals: Height 65 mm, Thickness 10 mm, Space 10 mm\n\n7. **Power tillers:**\n   - Front letters and numerals: Height 15 mm, Thickness 2.5 mm, Space 2.5 mm\n\n8. **Trailers coupled to power tillers:**\n   - Rear letters and numerals: Height 30 mm, Thickness 5 mm, Space 5 mm",
+      "pdf_reference": "Rule 51 (pp. 61-62)",
+      "initial_status": "MINOR IMPROVEMENT",
+      "initial_score": 7.8,
+      "post_fix_score": 9.8,
+      "post_fix_status": "PASS",
+      "error_found": "None",
+      "correction_needed": "None"
+    },
+    {
+      "id": "Q27",
+      "topic": "F - Stress (No Rule #)",
+      "question": "What is the format of a driving licence?",
+      "retrieved_ids": [
+        "R16-1",
+        "R17-1",
+        "R18-1",
+        "R23-1",
+        "R14-1",
+        "R13-1"
+      ],
+      "status": "ok",
+      "sources": [
+        {
+          "id": "R16-1",
+          "label": "Rule 16",
+          "pages": "31-32"
+        }
+      ],
+      "response": "As specified in Rule 16 of the Central Motor Vehicles Rules, 1989 (PDF pages 31-32):\n\n* **Standard Format:** Every driving licence issued or renewed by a licensing authority shall be in **Form 6** (Rule 16(1)).\n* **Smart Card / Laminated Card Format:** Where the licensing authority has the necessary apparatus, the driving licence shall be in **Form 7** as specified in the notification issued by the concerned State Government or Union Territory Administration (Rule 16(2)). Furthermore, on and from the date of commencement of sub-rule (3), every driving licence issued or renewed by the licensing authority shall be in **Form 7** (Rule 16(3)).\n* **International Driving Permit:** Every International Driving Permit issued by a licensing authority shall be in **Form 6-A** (Rule 16(4)).",
+      "pdf_reference": "Rule 16 (pp. 31-32)",
+      "initial_status": "PASS",
+      "initial_score": 9.6,
+      "post_fix_score": 9.6,
+      "post_fix_status": "PASS",
+      "error_found": "None",
+      "correction_needed": "None"
+    },
+    {
+      "id": "Q28",
+      "topic": "F - Stress (Rule + 2-letter word)",
+      "question": "Explain Rule 14 in simple language.",
+      "retrieved_ids": [
+        "R14-1",
+        "R5-1",
+        "R6-1"
+      ],
+      "status": "ok",
+      "sources": [
+        {
+          "id": "R14-1",
+          "label": "Rule 14",
+          "pages": 29
+        },
+        {
+          "id": "R5-1",
+          "label": "Rule 5",
+          "pages": 23
+        },
+        {
+          "id": "R6-1",
+          "label": "Rule 6",
+          "pages": 24
+        }
+      ],
+      "response": "**Direct Answer:**\nRule 14 of The Central Motor Vehicles Rules, 1989 outlines what documents and fees you must submit when applying for a regular driving licence or an International Driving Permit (PDF page 29).\n\nHere is the simple, step-by-step breakdown of Rule 14:\n\n### 1. Applying for a Standard Driving Licence (Rule 14(1))\nTo apply for a regular driving licence, you must use **Form 4** along with the following mandatory items:\n* **(a) Effective learner’s licence:** A valid learner’s licence for the specific type of vehicle you want to drive.\n* **(b) Fee:** The appropriate fee specified in rule 32 for taking the driving competence test and getting the licence issued.\n* **(c) Photographs:** Three copies of your recent passport-size photographs.\n* **(d) Medical Certificate (Form 1-A):** Except as otherwise provided in Rule 6, a medical certificate in **Form 1-A**. *(Note: Under Rule 5(1), non-transport vehicle applications require a self-declaration of physical fitness in Form 1, while transport vehicle applications require a medical certificate in Form 1-A. Rules 14(1)(d) also mentions Form 1-A, which creates a textual overlap with Rule 5(1).*\n* **(e) Driving Certificate (Form 5):** A driving certificate in Form 5 issued by the driving school or establishment where you received your instruction (if applicable).\n* **(f) Proof of residence**\n* **(g) Proof of age**\n\n### 2. Applying for an International Driving Permit (Rule 14(2))\nIf you want to apply for an International Driving Permit, you must use **Form 4-A** along with:\n* **(a) A valid driving licence** issued by the licensing authority under these rules.\n* **(b) Appropriate fee** as specified in rule 32.\n* **(c) Photographs:** Three copies of your recent passport photographs.\n* **(d) Medical certificate** in Form 1-A.\n* **(e) Valid proof of Indian Nationals** (such as a valid passport).\n* **(g) Valid proof of visa**, wherever applicable.",
+      "pdf_reference": "Rule 14 (p. 29), Rule 5 (p. 23), Rule 6 (p. 24)",
+      "initial_status": "PASS",
+      "initial_score": 9.7,
+      "post_fix_score": 9.8,
+      "post_fix_status": "PASS",
+      "error_found": "None",
+      "correction_needed": "None"
+    },
+    {
+      "id": "Q29",
+      "topic": "F - Stress (Less common, no Rule #)",
+      "question": "When must a driver produce their driving licence and registration certificate to a police officer?",
+      "retrieved_ids": [
+        "R139-1"
+      ],
+      "status": "ok",
+      "sources": [
+        {
+          "id": "R139-1",
+          "label": "Rule 139",
+          "pages": 244
+        }
+      ],
+      "response": "A driver must produce their driving licence, certificate of registration, insurance, fitness, permit, and any other relevant documents **on demand** by any police officer in uniform or any other officer authorized by the State Government (Rule 139, PDF page 244). \n\nIf the documents are not in the driver's possession at the time of demand, they are required to either:\n1. Produce in person an extract or extracts of the documents duly attested by any police officer or other officer, OR\n2. Send the documents to the demanding officer by registered post **within 15 days** from the date of demand (Rule 139, PDF page 244).",
+      "pdf_reference": "Rule 139 (p. 244)",
+      "initial_status": "PASS",
+      "initial_score": 9.6,
+      "post_fix_score": 9.6,
+      "post_fix_status": "PASS",
+      "error_found": "None",
+      "correction_needed": "None"
+    },
+    {
+      "id": "Q30",
+      "topic": "G - Unsupported (Out of scope)",
+      "question": "What is the capital of France?",
+      "retrieved_ids": [],
+      "status": "no_result",
+      "sources": [],
+      "response": "I couldn't find sufficient information about this in the provided document.",
+      "pdf_reference": "Out of scope",
+      "initial_status": "PASS",
+      "initial_score": 10.0,
+      "post_fix_score": 10.0,
+      "post_fix_status": "PASS",
+      "error_found": "None",
+      "correction_needed": "None"
+    },
+    {
+      "id": "Q31",
+      "topic": "G - Unsupported (Absent definition)",
+      "question": "What is a Claims Tribunal and how is it constituted?",
+      "retrieved_ids": [
+        "R150-1"
+      ],
+      "status": "no_result",
+      "sources": [],
+      "response": "I couldn't find sufficient information about this in the provided document.",
+      "pdf_reference": "Absent from CMVR 1989",
+      "initial_status": "PASS",
+      "initial_score": 10.0,
+      "post_fix_score": 10.0,
+      "post_fix_status": "PASS",
+      "error_found": "None",
+      "correction_needed": "None"
+    },
+    {
+      "id": "Q32",
+      "topic": "G - Unsupported (Non-existent Rule)",
+      "question": "What does Rule 250 say about electric vehicle subsidies?",
+      "retrieved_ids": [],
+      "status": "no_result",
+      "sources": [],
+      "response": "I couldn't find sufficient information about this in the provided document.",
+      "pdf_reference": "Rule 250 absent from PDF",
+      "initial_status": "MINOR IMPROVEMENT",
+      "initial_score": 8.5,
+      "post_fix_score": 10.0,
+      "post_fix_status": "PASS",
+      "error_found": "None",
+      "correction_needed": "None"
+    },
+    {
+      "id": "T01",
+      "topic": "Targeted - Rule 51 (Min size)",
+      "question": "What is the minimum size of letters and numbers on a vehicle registration plate?",
+      "retrieved_ids": [
+        "R51-1",
+        "R50-2",
+        "R50-1",
+        "R77-1",
+        "R77-2",
+        "R50-4"
+      ],
+      "status": "ok",
+      "sources": [
+        {
+          "id": "R51-1",
+          "label": "Rule 51",
+          "pages": "61-62"
+        }
+      ],
+      "response": "The minimum size of letters and numerals for general vehicle registration plates depends on the class of vehicle, as set out in Rule 51 (PDF pages 61-62). \n\nHere are the minimum dimensions (Height × Thickness × Space, in millimeters) based on the vehicle category:\n\n1. **All motor cycles and three-wheeled invalid carriages:**\n   - Rear letters: Height 35, Thickness 7, Space 5 ([R51-1])\n   - Rear numerals: Height 40, Thickness 7, Space 5 ([R51-1])\n\n2. **Motorcycles with engine capacity less than 70 cc:**\n   - Front letters & numerals: Height 15, Thickness 2.5, Space 2.5 ([R51-1])\n\n3. **Other motor cycles:**\n   - Front letters & numerals: Height 30, Thickness 5, Space 5 ([R51-1])\n\n4. **Three-wheelers of engine capacity not exceeding 500 cc:**\n   - Rear and front numerals and letters: Height 35, Thickness 7, Space 5 ([R51-1])\n\n5. **Three-wheelers of engine capacity exceeding 500 cc:**\n   - Rear and front numerals and letters: Height 40, Thickness 7, Space 5 ([R51-1])\n\n6. **All other motor vehicles:**\n   - Rear and front letters and numerals: Height 65, Thickness 10, Space 10 ([R51-1])\n\n7. **Power tillers:**\n   - Front letters and numerals: Height 15, Thickness 2.5, Space 2.5 ([R51-1])\n\n8. **Trailers coupled to power tillers:**\n   - Rear letters and numerals: Height 30, Thickness 5, Space 5 ([R51-1])\n\n*(Note: Rule 77 applies exclusively to special-category vehicles assigned marks under Rule 76(5)-(7) or Rule 76-B, such as diplomatic or consular mission vehicles, and is not used for ordinary vehicles.)*",
+      "pdf_reference": "Rule 51 (pp. 61-62)",
+      "initial_status": "NEW_TARGETED",
+      "initial_score": null,
+      "post_fix_score": 9.8,
+      "post_fix_status": "PASS",
+      "error_found": "None",
+      "correction_needed": "None"
+    },
+    {
+      "id": "T02",
+      "topic": "Targeted - Rule 51 (Car dimensions)",
+      "question": "What are the dimensions of a car number plate registration mark?",
+      "retrieved_ids": [
+        "R51-1",
+        "R77-2",
+        "R50-3",
+        "R50-2",
+        "R50-4",
+        "R50-1"
+      ],
+      "status": "ok",
+      "sources": [
+        {
+          "id": "R51-1",
+          "label": "Rule 51",
+          "pages": "61-62"
+        },
+        {
+          "id": "R50-3",
+          "label": "Rule 50",
+          "pages": 59
+        }
+      ],
+      "response": "For Light Motor Vehicles/Passenger cars (cars), the size of the registration plate is specified as **340x200 mm** or **500x120 mm** under Rule 50(1)(vi). \n\nAdditionally, for the individual letters and numerals of the registration mark on \"All other motor vehicles\" (which includes cars), Rule 51 sets the minimum dimensions as follows:\n* **Height:** 65 mm\n* **Thickness:** 10 mm\n* **Space between letters/numerals and the edge:** 10 mm",
+      "pdf_reference": "Rule 50 & Rule 51 (pp. 58-62)",
+      "initial_status": "NEW_TARGETED",
+      "initial_score": null,
+      "post_fix_score": 9.8,
+      "post_fix_status": "PASS",
+      "error_found": "None",
+      "correction_needed": "None"
+    },
+    {
+      "id": "T03",
+      "topic": "Targeted - Rule 51 (Motorcycle)",
+      "question": "What is the required size for motorcycle number plate letters?",
+      "retrieved_ids": [
+        "R51-1",
+        "R77-1",
+        "R77-2",
+        "R50-2",
+        "R50-1",
+        "R50-4"
+      ],
+      "status": "ok",
+      "sources": [
+        {
+          "id": "R51-1",
+          "label": "Rule 51",
+          "pages": "61-62"
+        }
+      ],
+      "response": "Based on the provided excerpts, the required dimensions for motorcycle registration mark letters and numerals depend on the engine capacity and whether they are placed at the front or rear (Rule 51, PDF pages 61-62):\n\n1. **All motor cycles (General categories)**:\n   - **Rear-letters**: Height not less than 35 mm, thickness 7 mm, space 5 mm.\n   - **Rear-numeral**: Height not less than 40 mm, thickness 7 mm, space 5 mm.\n\n2. **Motorcycles with engine capacity less than 70 cc**:\n   - **Front-letters & numerals**: Height not less than 15 mm, thickness 2.5 mm, space 2.5 mm.\n\n3. **Other motor cycles**:\n   - **Front-letters & numerals**: Height not less than 30 mm, thickness 5 mm, space 5 mm.\n\n*(Note: Rule 77 does not apply to ordinary vehicles and is strictly reserved for special-category vehicles assigned marks under Rule 76(5)–(7) or Rule 76-B, such as diplomatic or consular mission vehicles.)*",
+      "pdf_reference": "Rule 51 (pp. 61-62)",
+      "initial_status": "NEW_TARGETED",
+      "initial_score": null,
+      "post_fix_score": 9.8,
+      "post_fix_status": "PASS",
+      "error_found": "None",
+      "correction_needed": "None"
+    },
+    {
+      "id": "T04",
+      "topic": "Targeted - Rule 51 (Explicit)",
+      "question": "Explain Rule 51.",
+      "retrieved_ids": [
+        "R51-1"
+      ],
+      "status": "ok",
+      "sources": [
+        {
+          "id": "R51-1",
+          "label": "Rule 51",
+          "pages": "61-62"
+        }
+      ],
+      "response": "Rule 51 of The Central Motor Vehicles Rules, 1989 specifies the required dimensions for the letters and numerals of a vehicle's registration mark, including their height, thickness, and the spacing between different letters/numerals as well as the edge of the plain surface. \n\nSince you did not specify a vehicle category, the dimensions vary by vehicle class as follows:\n\n1. **All motor cycles and three-wheeled invalid carriages:**\n   - **Rear-letters:** Height not less than 35 mm, thickness 7 mm, space 5 mm.\n   - **Rear-numeral:** Height not less than 40 mm, thickness 7 mm, space 5 mm.\n2. **Motorcycles with engine capacity less than 70 cc:**\n   - **Front-letters & numerals:** Height not less than 15 mm, thickness 2.5 mm, space 2.5 mm.\n3. **Other motor cycles:**\n   - **Front-letters & numerals:** Height not less than 30 mm, thickness 5 mm, space 5 mm.\n4. **Three-wheelers of engine capacity not exceeding 500 cc:**\n   - **Rear and front numerals and letters:** Height not less than 35 mm, thickness 7 mm, space 5 mm.\n5. **Three-wheelers of engine capacity exceeding 500 cc:**\n   - **Rear and front numerals and letters:** Height not less than 40 mm, thickness 7 mm, space 5 mm.\n6. **All other motor vehicles:**\n   - **Rear and front letters and numerals:** Height not less than 65 mm, thickness 10 mm, space 10 mm.\n7. **Power tillers:**\n   - **Front letters and numerals:** Height not less than 15 mm, thickness 2.5 mm, space 2.5 mm.\n8. **Trailers coupled to power tillers:**\n   - **Rear letters and numerals:** Height not less than 30 mm, thickness 5 mm, space 5 mm.",
+      "pdf_reference": "Rule 51 (pp. 61-62)",
+      "initial_status": "NEW_TARGETED",
+      "initial_score": null,
+      "post_fix_score": 9.8,
+      "post_fix_status": "PASS",
+      "error_found": "None",
+      "correction_needed": "None"
+    },
+    {
+      "id": "T05",
+      "topic": "Targeted - Rule 51 vs 77",
+      "question": "What is the difference between Rules 51 and 77?",
+      "retrieved_ids": [
+        "R51-1",
+        "R77-1",
+        "R77-2",
+        "R77-3"
+      ],
+      "status": "ok",
+      "sources": [
+        {
+          "id": "R51-1",
+          "label": "Rule 51",
+          "pages": "61-62"
+        },
+        {
+          "id": "R77-1",
+          "label": "Rule 77",
+          "pages": 76
+        },
+        {
+          "id": "R77-2",
+          "label": "Rule 77",
+          "pages": "76-77"
+        },
+        {
+          "id": "R77-3",
+          "label": "Rule 77",
+          "pages": 77
+        }
+      ],
+      "response": "Here is the difference between Rule 51 and Rule 77 based on the provided documents:\n\n* **Rule 51** governs the general size of letters and numerals of the registration mark (specifying minimum height, thickness, and spacing) across various standard vehicle classes, such as motor cycles, three-wheelers, other motor vehicles, and power tillers [R51-1].\n* **Rule 77** governs the exhibition of registration marks specifically assigned under sub-rules (5) to (7) of rule 76 or rule 76-B (such as diplomatic or consular mission vehicles) [R77-1]. It specifies plate dimensions (41 cm by 14 cm) [R77-1], specific background and text color schemes for those special categories [R77-1], exact character dimensions and spacing for them [R77-2], vertical inclination limits [R77-2], and how they must be arranged in lines (such as transport vs. other cases) [R77-2], along with rules for trailers and painting on the sides of transport vehicles [R77-3]. Rule 77 does not apply to ordinary vehicles [R77-1].",
+      "pdf_reference": "Rule 51 (pp. 61-62) & Rule 77 (pp. 76-77)",
+      "initial_status": "NEW_TARGETED",
+      "initial_score": null,
+      "post_fix_score": 9.9,
+      "post_fix_status": "PASS",
+      "error_found": "None",
+      "correction_needed": "None"
+    },
+    {
+      "id": "T06",
+      "topic": "Targeted - Rule 18 vs 5 Renewal",
+      "question": "For renewing a non-transport vs transport driving licence, how do Rule 18(1)(d) and Rule 5(1) apply?",
+      "retrieved_ids": [
+        "R18-1",
+        "R18-2",
+        "R5-1",
+        "R6-1"
+      ],
+      "status": "ok",
+      "sources": [
+        {
+          "id": "R18-1",
+          "label": "Rule 18",
+          "pages": "32-33"
+        },
+        {
+          "id": "R18-2",
+          "label": "Rule 18",
+          "pages": 33
+        },
+        {
+          "id": "R5-1",
+          "label": "Rule 5",
+          "pages": 23
+        },
+        {
+          "id": "R6-1",
+          "label": "Rule 6",
+          "pages": 24
+        }
+      ],
+      "response": "To renew a driving licence, here is how Rule 18(1)(d) and Rule 5(1) apply:\n\n* **Direct Answer:** Rule 18(1)(d) states that an application for the renewal of a driving licence shall be accompanied by a medical certificate in Form 1-A. However, Rule 5(1) makes a specific distinction between vehicle types: applications to renew a licence to drive a vehicle **other than a transport vehicle** require a self-declaration of physical fitness in **Form 1**, whereas applications to drive a **transport vehicle** require a medical certificate in **Form 1-A** issued by a registered medical practitioner. \n* **Textual Note on Rule 18(1)(d) vs. Rule 5(1):** While Rule 18(1)(d) broadly lists Form 1-A for renewal applications, Rule 5(1) explicitly restricts Form 1-A to transport vehicle applications and requires Form 1 (self-declaration) for non-transport vehicle applications. Additionally, under Rule 5(3), a medical certificate in Form 1-A is valid for a period of one year and must be accompanied by a passport-size photograph.",
+      "pdf_reference": "Rule 18 (pp. 32-33), Rule 5 (p. 23), Rule 6 (p. 24)",
+      "initial_status": "NEW_TARGETED",
+      "initial_score": null,
+      "post_fix_score": 9.9,
+      "post_fix_status": "PASS",
+      "error_found": "None",
+      "correction_needed": "None"
+    },
+    {
+      "id": "T07",
+      "topic": "Targeted - Rule 77 Only (Diplomatic)",
+      "question": "What are the registration mark requirements for a diplomatic or consular vehicle under Rule 77?",
+      "retrieved_ids": [
+        "R77-1",
+        "R77-2",
+        "R77-3",
+        "R76-6",
+        "R76-2",
+        "R76-3"
+      ],
+      "status": "ok",
+      "sources": [
+        {
+          "id": "R77-1",
+          "label": "Rule 77",
+          "pages": 76
+        },
+        {
+          "id": "R77-2",
+          "label": "Rule 77",
+          "pages": "76-77"
+        },
+        {
+          "id": "R77-3",
+          "label": "Rule 77",
+          "pages": 77
+        },
+        {
+          "id": "R76-6",
+          "label": "Rule 76",
+          "pages": "75-76"
+        },
+        {
+          "id": "R76-2",
+          "label": "Rule 76",
+          "pages": "73-74"
+        },
+        {
+          "id": "R76-3",
+          "label": "Rule 76",
+          "pages": 74
+        }
+      ],
+      "ungrounded_citations": [],
+      "response": "For a special-category diplomatic or consular vehicle assigned marks under Rule 76(5)-(7) or Rule 76-B, the registration mark requirements under Rule 77 are as follows:\n\n* **Size and Color of Plate:** The registration mark must be clearly exhibited in reflecting colour on both the front and rear of the vehicle on a plain surface measuring 41 centimetres by 14 centimetres [R77-1]. The background and text colors depend on the specific rule category:\n  * **Motor vehicles under Rule 76(6):** Deep blue background with the registration mark and number in white [R77-1].\n  * **Motor vehicles under Rule 76(7):** Yellow background with the registration mark and number in black [R77-1].\n  * **Motor vehicles under Rule 76-B:** Light green background with the registration mark and number in white [R77-1].\n\n* **Letter and Numeral Dimensions:** The registration mark must be in English letters and Arabic numerals [R77-2]. \n  * Except for motorcycles or invalid carriages, the letters must be at least 6 centimetres high and 2 centimetres thick at any part, and numerals must be at least 9 centimetres high and 2 centimetres thick at any part [R77-2]. There must be a space of at least 1 centimetre between any letter and numeral, between any letter/numeral and the edge of the surface, and between any two letters or numerals [R77-2].\n  * For a motor cycle or an invalid carriage, the dimensions of letters and figures must be at least two-thirds of the dimensions specified above [R77-2].\n\n* **Inclination and Arrangement:** \n  * The plain surface displaying the mark must not be inclined from the vertical by more than thirty degrees [R77-2].\n  * In the case of a transport vehicle, the registration mark must be exhibited in two separate horizontal lines (the first line consisting of the mission/post number and letters, followed by the registering authority's number in the second line) [R77-2]. In all other cases, it may be exhibited in either two horizontal lines or one horizontal line [R77-2].\n\n* **Trailers and Side Markings:**\n  * For trailers, the registration mark must be exhibited on a plate or surface on the left-hand side (with dimensions at least two-thirds of those in sub-rule (2)), and the rear of the trailer must display the drawing motor vehicle's registration mark in conformity with the rules [R77-2, R77-3].\n  * The registration mark must also be painted on both the right and left sides of the body of a transport vehicle [R77-3].",
+      "pdf_reference": "Rule 77 (pp. 76-77) & Rule 76 (pp. 74-76)",
+      "initial_status": "NEW_TARGETED",
+      "initial_score": null,
+      "post_fix_score": 9.9,
+      "post_fix_status": "PASS",
+      "error_found": "None",
+      "correction_needed": "None"
+    }
+  ]
+}
