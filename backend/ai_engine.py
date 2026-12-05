@@ -1,6 +1,7 @@
 """Question -> retrieval -> Gemini -> grounded, cited answer. No API call is made unless
 retrieval found something, the cache missed and the user is within limits."""
 import re
+import logging
 from . import config, cache
 from .knowledge_base import KnowledgeBase, best_excerpt, tokenize
 from .usage_tracker import UsageTracker
@@ -169,16 +170,30 @@ class Engine:
             return _result("error", "The assistant isn't configured yet (missing API key). Please contact the administrator.")
 
         prompt = self._prompt(q, hits, history if follow else [], language=language)
+        
         try:
             raw, in_t, out_t = self.generate(prompt)
         except Exception as e:
+            logging.exception("Gemini API request failed")
+
             code = getattr(e, "code", None) or getattr(e, "status_code", None)
+
             if code == 429 or "RESOURCE_EXHAUSTED" in str(getattr(e, "status", "")):
                 self.tracker.record(user_id, "quota", True, model=model)
-                return _result("quota", "The AI service is busy or its quota is used up right now. Please try again in a minute.")
+                return _result(
+                    "quota",
+                    "The AI service is busy or its quota is used up right now. Please try again in a minute."
+                )
+
             self.tracker.record(user_id, "error", True, model=model)
-            return _result("error", "Sorry, I couldn't reach the AI service. Please try again shortly.")
+            return _result(
+                "error",
+                "Sorry, I couldn't reach the AI service. Please try again shortly."
+            )
+
         self.tracker.record(user_id, "api", True, in_t, out_t, model)
+
+
 
         text, ids = _parse(raw or "", hits)
         if not text or text.startswith(NO_INFO[:40]):
